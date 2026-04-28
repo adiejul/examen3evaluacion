@@ -6,3 +6,6 @@ services:
       -"3000:3306"
     database:
       image: postgrees
+
+  #aqui pondria las conexiones a RDS
+  # es decir el codigo de acceso (ese nombre largo que te aparece en RDS), el nombre de la base de datos, el nombre de usuario, contraseña,...
