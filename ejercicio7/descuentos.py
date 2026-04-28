@@ -1,6 +1,14 @@
 def calcular_precio_final(precio : int, descuento: int):
+    '''
+    funcion para que reciba un precio y descuento a aplicar y devuelve el total con el descuento aplicado
     
-    return precio - precio*descuento
+    '''
+
+    
+    precioFinal = precio - ((precio*descuento)/100)
+    
+    
+    return precioFinal
 
 if __name__=='__main__':
-    calcular_precio_final(5, 10)
+    print (calcular_precio_final(5, 10))
